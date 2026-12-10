@@ -39,6 +39,5 @@ Requires Python 3. Nothing to install: SQLite comes with Python.
 
 The first run creates an empty `dinogame.db` next to `app.py`. Data is kept between runs, so delete `dinogame.db` to start over.
 
-**Optional, to start with the sample data:** before running `app.py`, build the database from the SQL file with `sqlite3 dinogame.db < dinogame.sql`. The example queries at the end of that file also run, so the result adds a player `dave`, adds one finished game, and deletes game 1.
 
 Rules enforced by the database: usernames are unique, scores cannot be negative, and every game must belong to an existing player. Rules enforced by `app.py`: a score can only go up, and a finished game cannot be changed.
